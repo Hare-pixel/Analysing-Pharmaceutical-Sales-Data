@@ -1,6 +1,6 @@
 # Analysing-Pharmaceutical-Sales-Data
-Analysing pharmaceutical sales data from Kaggle/
-https://roadmap.sh/projects/pharmaceutical-sales-data
+Analysing pharmaceutical sales data from Kaggle\
+https://roadmap.sh/projects/pharmaceutical-sales-data \
 Answer the following questions using Pandas and Matplotlib:
 - What are the total sales quantities for each drug category (ATC code)?
 - Which individual drug brands have the highest total sales?
